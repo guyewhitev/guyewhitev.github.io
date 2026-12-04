@@ -1,5 +1,5 @@
 ---
-layout: search
+layout: page
 title: Search
 icon: "fa-search"
 permalink: /search/
