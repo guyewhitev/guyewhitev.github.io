@@ -1,0 +1,16 @@
+organization:
+  name: The Oregon Nature Conservancy
+  tagline: Friendship. Community. Tradition.
+  description: >
+    Bringing people together through
+    community, service, and shared traditions.
+
+  email: info@example.org
+  phone: "000-000-0000"
+  address: Wilsonville, Oregon
+
+  colors:
+    primary: "#78634e"
+    secondary: "#ede6dc"
+    background: "#faf9f6"
+    text: "#38332e"
