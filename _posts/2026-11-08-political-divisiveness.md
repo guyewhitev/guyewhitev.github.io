@@ -5,8 +5,6 @@ date:   2026-11-08 12:16:49 -0800
 tags: [community, politics]
 ---
 
-{%include background.html%}
-
 What makes a good country or a good government? Think about it. Why would you put your faith in your government? The answer lies in the trust and confidence in being represented and given a voice. 
 
 Now, something bad is happening to our country and the world behind the scenes. From Europe to North America and Asia, all around the world something is changing the way the world governments are run and the choices that are made. Have you ever experienced peer pressure? Imagine it 10 times worse. To the point of threats. Anonymous senders have been threatening members of Congress in order to influence the government. 
