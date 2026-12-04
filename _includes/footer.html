@@ -1,0 +1,26 @@
+<footer class="site-footer">
+  <div class="container">
+
+    <h2>{{ site.data.site.organization.name }}</h2>
+
+    <p>
+      {{ site.data.site.organization.tagline }}
+    </p>
+
+    <p>
+      {{ site.data.site.organization.address }}
+    </p>
+
+    <p>
+      <a href="mailto:{{ site.data.site.organization.email }}">
+        {{ site.data.site.organization.email }}
+      </a>
+    </p>
+
+    <p class="copyright">
+      &copy; {{ 'now' | date: "%Y" }}
+      {{ site.data.site.organization.name }}
+    </p>
+
+  </div>
+</footer>

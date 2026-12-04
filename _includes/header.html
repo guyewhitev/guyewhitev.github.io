@@ -1,0 +1,145 @@
+<style>
+  .header-inner {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    padding: 16px 20px !important;
+    gap: 20px !important;
+  }
+
+  .main-navigation {
+    display: flex !important;
+    align-items: center !important;
+    gap: 18px !important;
+    margin-left: auto !important;
+    margin-right: 0 !important;
+  }
+
+  .subscribe-box {
+    margin-left: 0 !important;
+  }
+
+  .subscribe-box a {
+    display: inline-block !important;
+    white-space: nowrap !important;
+    line-height: 1.4 !important;
+    background-color: transparent !important;
+    border: 2px solid #4A6741 !important;
+    border-radius: 6px !important;
+    padding: 6px 14px !important;
+    color: #4A6741 !important;
+    text-decoration: none !important;
+    font-weight: 600 !important;
+  }
+
+  .subscribe-box a:hover {
+    background-color: #4A6741 !important;
+    color: #FFFFFF !important;
+  }
+</style>
+
+<header class="site-header">
+  <div class="container header-inner">
+
+    <a class="site-brand" href="{{ '/' | relative_url }}">
+      {{ site.data.site.organization.name }}
+    </a>
+
+    <nav class="main-navigation">
+      <a href="{{ '/' | relative_url }}">Home</a>
+      <a href="{{ '/about/' | relative_url }}">About</a>
+      <a href="{{ '/history/' | relative_url }}">History</a>
+      <a href="{{ '/events/' | relative_url }}">Events</a>
+      <a href="{{ '/gallery/' | relative_url }}">Gallery</a>
+      <a href="{{ '/membership/' | relative_url }}">Membership</a>
+      <a href="{{ '/contact/' | relative_url }}">Contact</a>
+    </nav>
+
+    </head>
+<body>
+
+  <div class="dropdown">
+    <button class="dropbtn">Events <span class="arrow">▼</span></button>
+    <div class="dropdown-content">
+      <a href="/upcoming/">Upcoming</a>
+      <a href="#">Option 2</a>
+      <a href="#">Option 3</a>
+    </div>
+  </div>
+
+</body>
+</html>
+
+
+    <div class="subscribe-box">
+      <a href="{{ '/subscribe/' | relative_url }}">Subscribe</a>
+    </div>
+
+  </div>
+</header>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hover Dropdown</title>
+  <style>
+    /* Container needed to position the dropdown content */
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    /* Style the dropdown button */
+    .dropbtn {
+      background-color: #979799;
+      color: white;
+      padding: 12px 16px;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    /* Rotating arrow */
+    .arrow {
+      display: inline-block;
+      margin-left: 8px;
+      transition: transform 0.2s ease;
+    }
+
+    /* Flip the arrow when hovering */
+    .dropdown:hover .arrow {
+      transform: rotate(180deg);
+    }
+
+    /* Dropdown Content (Hidden by Default) */
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #ffffff;
+      min-width: 160px;
+      box-shadow: 0px 8px 16px rgba(0,0,0,0.15);
+      border-radius: 6px;
+      z-index: 1;
+      overflow: hidden;
+    }
+
+    /* Links inside the dropdown */
+    .dropdown-content a {
+      color: #333;
+      padding: 12px 16px;
+      text-decoration: none;
+      display: block;
+    }
+
+    /* Change color of dropdown links on hover */
+    .dropdown-content a:hover {
+      background-color: #f1f5f9;
+    }
+
+    /* Show the dropdown menu on hover */
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+  </style>
