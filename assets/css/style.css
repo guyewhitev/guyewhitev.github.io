@@ -381,3 +381,23 @@ main > .container .event-card h2 { margin-top: 0; font-size: 1.4rem; }
   object-fit: cover;
   border-radius: var(--radius);
 }
+
+/* ---------- Monthly challenge box ---------- */
+.challenge-box {
+  margin: 0 0 2.5rem;
+  padding: 1.5rem 1.75rem;
+  background: var(--color-white);
+  border: 1px solid var(--color-secondary);
+  border-left: 6px solid var(--color-primary);
+  border-radius: var(--radius);
+}
+.challenge-label {
+  margin: 0 0 0.25rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+.challenge-box h2 { margin: 0 0 0.5rem; }
+.challenge-link { font-weight: 600; }

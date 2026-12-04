@@ -15,7 +15,13 @@ layout: default
 
 <div class="home">
   <h2 class="post-list-heading">Latest News & Updates</h2>
-  ...
+  
+  <div class="home">
+  {% include challenge.html %}
+
+  <h2 class="post-list-heading">Latest News & Updates</h2>
+
+  <ul class="post-list">
 
   <ul class="post-list">
     {% for post in site.posts %}
