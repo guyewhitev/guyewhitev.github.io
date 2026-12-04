@@ -9,7 +9,7 @@ What makes a good country or a good government? Think about it. Why would you pu
 
 Now, something bad is happening to our country and the world behind the scenes. From Europe to North America and Asia, all around the world something is changing the way the world governments are run and the choices that are made. Have you ever experienced peer pressure? Imagine it 10 times worse. To the point of threats. Anonymous senders have been threatening members of Congress in order to influence the government. 
 
-Yes, threats are part of the problem now. Recently members of Congress and other government officials have reported notes, calls, and letters addressed to them bearing threats of murder, raping, and more to them and others around them. In extreme cases, threats to officials and their families have caused some governors and Congress members to be forced to change their public viewpoint that they are arguing for or against while they personally believe something else. In other cases, some officials have been threatened to the point of forcing them to add security measures and change daily life, and in the end, quit their job and move to somewhere else. 
+So yes actually, threats are part of the problem now. Recently members of Congress and other government officials have reported notes, calls, and letters addressed to them bearing threats of murder, raping, and more to them and others around them. In extreme cases, threats to officials and their families have caused some governors and Congress members to be forced to change their public viewpoint that they are arguing for or against while they personally believe something else. In other cases, some officials have been threatened to the point of forcing them to add security measures and change daily life, and in the end, quit their job and move to somewhere else. 
 
 This is called political divisiveness or polarization, sometimes referred to as the “Great Divide”. Again, political divisiveness is happening all around the world. Political divisiveness is essentially disagreeing on how our government should be run, but so extremely that it is impossible to discuss or even talk about the opposing side. Disagreeing about running a country or government is entirely normal and is in fact good for a government. Political divisiveness is now reaching the point where it is leading to polarized views, blaming, violence, riots, and threats. 
 
@@ -59,4 +59,4 @@ Just having a community group or a larger group to share your thoughts on politi
 
 
 
-Written By Guy White on November 2026 
+Written By Guy White on November 8, 2026 
