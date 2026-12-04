@@ -4,7 +4,6 @@ title: UnSubscribe
 permalink: /unsubscribe/
 hide: true
 ---
-{% include background.html %}
 
 <div class="subscribe-box">
 
