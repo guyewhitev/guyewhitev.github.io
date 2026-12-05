@@ -47,27 +47,38 @@
 
     <nav class="main-navigation">
       <a href="{{ '/' | relative_url }}">Home</a>
+      <a href="{{ '/about/' | relative_url }}">About</a>
       <a href="{{ '/monthly-issue/' | relative_url }}">Monthly Issue</a>
-      <a href="{{ '/search/' | relative_url }}">Search</a>
+      <a href="{{ '/events/' | relative_url }}">Events</a>
       <a href="{{ '/getInvolved/' | relative_url }}">Get Involved</a>
       <a href="{{ '/contact/' | relative_url }}">Contact</a>
+      <a href="{{ '/search/' | relative_url }}">Search</a>
+  
     </nav>
 
     </head>
 <body>
 
   <div class="dropdown">
-    <button class="dropbtn">Events <span class="arrow">▼</span></button>
-    <div class="dropdown-content">
-      <a href="/upcoming/">Upcoming</a>
-    </div>
-  </div>
-
-  <div class="dropdown">
     <button class="dropbtn">About <span class="arrow">▼</span></button>
     <div class="dropdown-content">
       <a href="/mission/">Mission</a>
       <a href="/creator/">About The Creator</a>
+    </div>
+  </div>
+
+  <div class="dropdown">
+    <button class="dropbtn">Monthly Issue <span class="arrow">▼</span></button>
+    <div class="dropdown-content">
+      <a href="/latest-issue/">Latest Issue</a>
+      <a href="/subscribe/">Subscribe to Newsletter</a>
+    </div>
+  </div>
+
+  <div class="dropdown">
+    <button class="dropbtn">Events <span class="arrow">▼</span></button>
+    <div class="dropdown-content">
+      <a href="/upcoming/">Upcoming</a>
     </div>
   </div>
 
