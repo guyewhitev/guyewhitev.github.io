@@ -4,4 +4,4 @@ title: Upcoming Events
 permalink: /upcoming/
 ---
 
-# PLS WORK
+{% include events.yml %}
