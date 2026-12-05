@@ -359,6 +359,8 @@ main > .container {
 
 @media (max-width: 640px) {
   .site-header { position: static; }
+  .site-brand { font-size: 1.25rem; }
+  .header-inner { column-gap: 12px; }
   .home { padding-top: 2.5rem; padding-bottom: 3rem; }
   main > .container { padding-top: 2rem; padding-bottom: 3rem; }
 }
