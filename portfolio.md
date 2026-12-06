@@ -12,6 +12,5 @@ permalink: /monthly-issue/
     <h2>{{ issue.title }}</h2>
     <p class="issue-meta"><strong>When:</strong> {{ issue.date }}<br>
     <p>{{ issue.description }}</p>
-  </div>
+
 {% endfor %}
-</div>

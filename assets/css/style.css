@@ -420,6 +420,7 @@ main > .container .event-card h2 { margin-top: 0; font-size: 1.4rem; }
 .event-card p:last-child { margin-bottom: 0; }
 
 /* ---------- Monthly Issues ---------- */
+
 .issue-list { display: grid; gap: 1.25rem; margin: 2rem 0; }
 
 .issue-card {
