@@ -6,10 +6,12 @@ permalink: /monthly-issue/
 
 # This Month’s Issue
 
-{% for post in site.posts %}
-<div class="issue-card">
-  <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-  <p class="issue-date">{{ post.date | date: "%B %Y" }}</p>
-  <p>{{ post.content | strip_html | truncatewords: 30 }}</p>
-</div>
+<div class="issue-list">
+{% for issue in site.data.monthly-issue %}
+  <div class="issue-card">
+    <h2>{{ issue.title }}</h2>
+    <p class="issue-meta"><strong>When:</strong> {{ issue.date }}<br>
+    <p>{{ issue.description }}</p>
+  </div>
 {% endfor %}
+</div>
