@@ -1,22 +1,18 @@
 ---
 layout: page
-title: Upcoming Events
-permalink: /upcoming/
+title: Monthly Issue
+permalink: /monthly-issue/
 ---
 
-# Upcoming Events
+# This Month’s Issue
 
-Here's what's coming up in the month of December.
-
-<div class="event-list">
-{% for event in site.data.events %}
-  <div class="event-card">
-    <h2>{{ event.title }}</h2>
-    <p class="event-meta"><strong>When:</strong> {{ event.date }}<br>
-    <strong>Where:</strong> {{ event.location }}</p>
-    <p>{{ event.description }}</p>
+<div class="issue-list">
+{% for issue in site.data.monthly-issue %}
+  <div class="issue-card">
+    <h2>{{ issue.title }}</h2>
+    <p class="issue-meta"><strong>When:</strong> {{ issue.date }}</p>
+    <p>{{ issue.description }}</p>
+    {% if issue.link %}<p><a href="{{ issue.link | relative_url }}">Read the full issue →</a></p>{% endif %}
   </div>
 {% endfor %}
 </div>
-
-Questions about an event? [Contact us]({{ '/contact/' | relative_url }}).
