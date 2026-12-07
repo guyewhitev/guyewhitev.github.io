@@ -1,18 +1,17 @@
 ---
 layout: page
-title: Monthly Issue
-permalink: /monthly-issue/
+title: Upcoming Events
+permalink: /upcoming/
 ---
 
-# This Month’s Issue
+# Upcoming events in the month of December.
 
-<div class="issue-list">
-{% for issue in site.data.monthly-issue %}
-  <div class="issue-card">
-    <h2>{{ issue.title }}</h2>
-    <p class="issue-meta"><strong>When:</strong> {{ issue.date }}</p>
-    <p>{{ issue.description }}</p>
-    {% if issue.link %}<p><a href="{{ issue.link | relative_url }}">Read the full issue →</a></p>{% endif %}
+<div class="event-list">
+{% for event in site.data.events %}
+  <div class="event-card">
+    <h2>{{ event.title }}</h2>
+    <p class="event-meta"><strong>When:</strong> {{ event.date }}</p>
+    <p>{{ event.description }}</p>
   </div>
 {% endfor %}
 </div>
