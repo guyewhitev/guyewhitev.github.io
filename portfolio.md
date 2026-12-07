@@ -10,8 +10,6 @@ permalink: /monthly-issue/
 {% for issue in site.data.monthly-issue %}
   <div class="issue-card">
     <h2>{{ issue.title }}</h2>
-    <p class="issue-meta"><strong>When:</strong> {{ issue.date }}<br>
+    <p class="issue-meta"><strong>When:</strong> {{ issue.date }}<p>
     <p>{{ issue.description }}</p>
-</div>
 {% endfor %}
-</div>
