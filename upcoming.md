@@ -4,7 +4,7 @@ title: Upcoming Events
 permalink: /upcoming/
 ---
 
-### Upcoming events in the month of December.
+# Upcoming events in the month of December.
 
 <div class="event-list">
 {% for event in site.data.events %}
