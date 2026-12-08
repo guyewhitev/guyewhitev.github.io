@@ -12,6 +12,7 @@ permalink: /upcoming/
     <h2>{{ event.title }}</h2>
     <p class="event-meta"><strong>When:</strong> {{ event.date }}</p>
     <p>{{ event.description }}</p>
+    <p>{{ event.link }}</p>
   </div>
 {% endfor %}
 </div>
