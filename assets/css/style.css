@@ -440,6 +440,8 @@ main > .container .issue-card h2 { margin-top: 0; font-size: 1.4rem; }
 .issue-meta { color: var(--color-primary); }
 .issue-card p:last-child { margin-bottom: 0; }
 
+.challenge-link { font-weight: 600; }
+
 /* ---------- Homepage photo/video banner ---------- */
 .hero {
   position: relative;
